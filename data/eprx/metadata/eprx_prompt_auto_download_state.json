@@ -1,6 +1,6 @@
 {
-  "last_request_date_jst": "2026-11-30",
-  "requested_at_jst": "2026-11-30T11:30:17.717597+09:00",
+  "last_request_date_jst": "2026-12-01",
+  "requested_at_jst": "2026-12-01T18:45:23.335186+09:00",
   "source_url": "https://www.eprx.or.jp/information/files/2026_1-0_prompt.zip",
   "status": "완료",
   "user_agent": "LX-International-Japan-Market-Monitor/1.0 (EPRX-approved; internal-analysis; daily-download)",
@@ -140,13 +140,30 @@
         "Tohoku",
         "Tokyo"
       ]
+    },
+    {
+      "file_name": "202612_1-0_prompt.csv",
+      "rows": 864,
+      "date_min": "2026-12-01",
+      "date_max": "2026-12-02",
+      "areas": [
+        "Chubu",
+        "Chugoku",
+        "Hokkaido",
+        "Hokuriku",
+        "Kansai",
+        "Kyushu",
+        "Shikoku",
+        "Tohoku",
+        "Tokyo"
+      ]
     }
   ],
   "final_url": "https://www.eprx.or.jp/information/files/2026_1-0_prompt.zip",
-  "archive_sha256": "818c7d9b8e20f02298100f730f1eeba4eea35b17affa4071da8ddad58b5311b4",
-  "archive_size": 2661328,
+  "archive_sha256": "f74fcb2a9ae9f289403b9b0a47921266b605b0c5a361b7b9d32cd89f4c31c82e",
+  "archive_size": 2687386,
   "changed_files": [
-    "202611_1-0_prompt.csv"
+    "202612_1-0_prompt.csv"
   ],
   "unchanged_files": [
     "202604_1-0_prompt.csv",
@@ -155,6 +172,7 @@
     "202607_1-0_prompt.csv",
     "202608_1-0_prompt.csv",
     "202609_1-0_prompt.csv",
-    "202610_1-0_prompt.csv"
+    "202610_1-0_prompt.csv",
+    "202611_1-0_prompt.csv"
   ]
 }
