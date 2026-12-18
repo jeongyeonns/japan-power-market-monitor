@@ -1,6 +1,6 @@
 {
-  "last_request_date_jst": "2026-12-17",
-  "requested_at_jst": "2026-12-17T10:43:18.862292+09:00",
+  "last_request_date_jst": "2026-12-18",
+  "requested_at_jst": "2026-12-18T09:15:40.449302+09:00",
   "source_url": "https://www.eprx.or.jp/information/files/2026_1-0_prompt.zip",
   "status": "완료",
   "user_agent": "LX-International-Japan-Market-Monitor/1.0 (EPRX-approved; internal-analysis; daily-download)",
@@ -143,9 +143,9 @@
     },
     {
       "file_name": "202612_1-0_prompt.csv",
-      "rows": 7344,
+      "rows": 7776,
       "date_min": "2026-12-01",
-      "date_max": "2026-12-17",
+      "date_max": "2026-12-18",
       "areas": [
         "Chubu",
         "Chugoku",
@@ -160,8 +160,8 @@
     }
   ],
   "final_url": "https://www.eprx.or.jp/information/files/2026_1-0_prompt.zip",
-  "archive_sha256": "b6648a37086374421aadddd63bd58575d832cc88e238f9d2f0f69597c873946f",
-  "archive_size": 2868827,
+  "archive_sha256": "57584f6aa8b26333a114b9e2ff2d4b14ebfa0561bfc23fe8c4f4c99c8efe458d",
+  "archive_size": 2881361,
   "changed_files": [
     "202612_1-0_prompt.csv"
   ],
